@@ -6,21 +6,182 @@
     <title>projeto final </title>
     <link rel="stylesheet" href="estilos/style.css">
     <link rel="shortcut icon" href="favicon.svg" type="image/svg">
+
+    <script src="https://kit.fontawesome.com/e29b0b58b1.js" crossorigin="anonymous"></script>
 </head>
 <body>
     <header>
         <nav id="menu">
             <ul>
-                <li><a href="#">Home</a></li>
-                <li><a href="#">Slkills</a></li>
-                <li><a href="#">Formação</a></li>
-                <li><a href="#">Projetos</a></li>
-                <li><a href="#">Tema</a></li>
+                <li><a href="#"><i class="fa-solid fa-house"></i></a></li>
+                <li><a href="#skills"><i class="fa-solid fa-brain"></i></a></li>
+                <li><a href="#formaçao"><i class="fa-solid fa-graduation-cap"></i></a></li>
+                <li><a href="#projetos"><i class="fa-solid fa-book"></i></a></li>
+                <li><a href="#"><i class="fa-solid fa-moon"></i></a></li>
             </ul>
         </nav>
     </header>
     <main>
-        <h1>Em breve</h1>
+        <section id="ficha">
+            <img src="imagens/guanabara-perfil.jpg" alt="foto de perfil" class="foto">
+            <h1>Meu site </h1>
+            <P>Lorem ipsum dolor sit amet consectetur adipisicing elit. Veniam aliquam minima similique velit sit ab minus laboriosam doloribus! Fugiat iure praesentium voluptate similique fugit, quasi minima exercitationem vel ipsam delectus?</P>
+            <div id="social">
+                <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                <a href="#"><i class="fa-brands fa-github"></i></a>
+                <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                
+            </div>
+        </section>
+        <section id="detalhes">
+
+            <article id="video" >
+                <h2><i class="fa-solid fa-handshake-angle"></i> Deixe-me mostrar</h2>
+                <div class="video-conteiner">
+                    <iframe width="560" height="315" src="https://www.youtube.com/embed/EFmxPMdBqmU?si=-N2T8TXhg4EAPey2" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+            </article>
+
+            <article id="skills">
+                <h2><i class="fa-solid fa-brain"></i> Minhas Skills</h2>
+
+                <div id="skills-conteiner">
+                    <div class="item">
+                        <div class="info">
+                            <span class="nome">
+                                HTML
+                            </span>
+                            <span class="porcent">
+                                90%
+                            </span>
+                        </div>
+
+                        <div class="barra">
+                            <div class="progresso" style="width: 90%;">
+
+                            </div>
+                        </div>
+                    </div>
+
+                
+                
+               
+                    <div class="item">
+                        <div class="info">
+                            <span class="nome">
+                                CSS3
+                            </span>
+                            <span class="porcent">
+                                90%
+                            </span>
+                        </div>
+
+                        <div class="barra">
+                            <div class="progresso" style="width: 90%;">
+
+                            </div>
+                        </div>
+                    </div>
+
+                     <div class="item">
+                        <div class="info">
+                            <span class="nome">
+                                JavaScript
+                            </span>
+                            <span class="porcent">
+                                0%
+                            </span>
+                        </div>
+
+                        <div class="barra">
+                            <div class="progresso" style="width: 0%;">
+
+                            </div>
+                        </div>
+                    </div>
+
+                      <div class="item">
+                        <div class="info">
+                            <span class="nome">
+                                Comunicação
+                            </span>
+                            <span class="porcent">
+                                75%
+                            </span>
+                        </div>
+
+                        <div class="barra">
+                            <div class="progresso" style="width: 75%;">
+
+                            </div>
+                        </div>
+                    </div>
+
+
+                </div>
+
+            </article>
+
+            <article id="formaçao">
+                <h2><i class="fa-solid fa-graduation-cap"></i> Formação</h2>
+
+                <div id="formaçao-conteiner">
+                    <div id="curso">
+                        <p id="periodo">
+                            2023-2026
+                        </p>
+                        <p id="instituiçao">
+                            Gustavo Adolfo
+                        </p>
+                        <p id="titulaçao">Estudante</p>
+
+                    </div>
+                </div>
+
+                <div id="formaçao-conteiner"> <div id="curso">
+                        <p id="periodo">
+                            2019-2022
+                        </p>
+                        <p id="instituiçao">
+                            São Caetano
+                        </p>
+                        <p id="titulaçao">Estudante</p>
+
+                    </div></div>
+                
+                <div id="formaçao-conteiner">
+                      <div id="curso">
+                        <p id="periodo">
+                            5°ano-1°ano
+                        </p>
+                        <p id="instituiçao">
+                            Kumon
+                        </p>
+                        <p id="titulaçao">Estudante</p>
+
+                    </div></div>
+                     
+            </article>
+
+            <article id="projetos">
+                <h2><i class="fa-solid fa-book"></i> Projetos</h2>
+
+                <div class="projeto-conteiner">
+                    <div class="projeto">
+                        <img src="imagens/projeto-01-videos.jpg" alt="" class="foto">
+                        <div class="projeto-info">
+                            <p class="periodo">2025</p>
+                            <h3 class="titulo"></h3>
+                            <p>Projeto contruido</p>
+                            <details class="descricao">
+                            <summary>Saiba mais....</summary><p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Fuga quaerat obcaecati ab possimus sunt totam nisi consequuntur? Architecto nemo, quas incidunt illum voluptates blanditiis quam ducimus sed ut, nam veniam. Lorem ipsum dolor sit amet consectetur adipisicing elit. Similique molestias rerum id cupiditate, totam vitae commodi rem, nobis cumque sint eligendi nesciunt perferendis quam voluptates officiis laudantium unde aliquam architecto.</p>
+                            </details>
+                        </div>
+                    </div>
+                </div>
+            </article>
+        </section>
     </main>
     <footer>
 
